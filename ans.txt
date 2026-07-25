@@ -1,0 +1,11 @@
+Question-A1: Answer: B -  A	B	C	*	+
+Question-A2: Answer: D - The most recently opened bracket must be closed first (LIFO). 
+Question-A3: Answer: A -  (0)
+Question-A4: Answer: C -  Moving	backwards	requires	the	previous	node,	which	a	singly	linked	list	cannot	reach	without	traversing	from	the	star.
+Question-A5: Answer: B -   Discarded	and	their	memory	freed,	because	a	new	branch	of	history	has	starte
+Question-A6: Answer: D - An	adjacency	list	is	better,	because	it	uses	O(n	+	m)	memory	instead	of	the	matrix’s	O(n^2 
+Question-A7: Answer: B -  BFS	minimises	the	number	of	edges	in	a	path,	not	the	total	weight	of	the	pat
+Question-A8: Answer: C - A	tree	that	degenerates	into	a	chain,	making	search	cost	
+O(n)
+Question-A9: Answer: A -Sort	the	array	first,	then	compare	only	adjacent	elements	in	a	single	pass  
+Question-A10: Answer: D - The	result	of	malloc	is	not	checked	against	NULL ,	so	a	failed	allocation	causes	an	immediate	crash
